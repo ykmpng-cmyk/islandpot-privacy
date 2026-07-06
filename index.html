@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Island Pot — Privacy Policy</title>
+  <meta name="description" content="Privacy policy for the Island Pot app." />
+  <style>
+    :root { color-scheme: light dark; }
+    * { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65; color: #1a1614; background: #fbf7f1;
+      margin: 0; padding: 0;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 40px 22px 80px; }
+    h1 { font-size: 30px; line-height: 1.2; margin: 0 0 4px; }
+    h2 { font-size: 19px; margin: 34px 0 8px; }
+    .updated { color: #6b625b; font-size: 14px; margin: 0 0 28px; }
+    p, li { font-size: 16px; }
+    ul { padding-left: 20px; }
+    li { margin: 6px 0; }
+    a { color: #d4521e; }
+    .lead { background: #fff; border: 1px solid #ece5db; border-radius: 12px; padding: 16px 18px; margin: 20px 0; }
+    .lead ul { margin: 8px 0 0; }
+    hr { border: none; border-top: 1px solid #ece5db; margin: 28px 0; }
+    footer { color: #6b625b; font-size: 13px; margin-top: 40px; }
+    @media (prefers-color-scheme: dark) {
+      body { background: #17130f; color: #ece5db; }
+      .lead { background: #221c16; border-color: #37302a; }
+      .updated, footer { color: #a49a90; }
+      hr { border-top-color: #37302a; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Island Pot — Privacy Policy</h1>
+    <p class="updated">Last updated: July 6, 2026</p>
+
+    <p>Island Pot helps you discover authentic local food spots in Grenada. We built it to be honest about food, and we're honest about your data too: we collect as little as possible, we don't run ads, and we don't sell your information. This policy explains what the app collects, why, and who it's shared with.</p>
+
+    <div class="lead">
+      <strong>The short version</strong>
+      <ul>
+        <li>You can use Island Pot <strong>without an account, name, email, or phone number</strong>.</li>
+        <li>We use your <strong>location only while you're using the app</strong>, to show spots near you and build itineraries.</li>
+        <li>We <strong>don't show ads, don't sell your data, and don't use third-party advertising or analytics trackers</strong>.</li>
+      </ul>
+    </div>
+
+    <h2>Information we collect</h2>
+
+    <p><strong>Location.</strong> If you grant permission, the app uses your device's location <em>while you are using it</em> ("when in use") to show food spots near you, power the "near me" feed, and build location-aware itineraries. Your coordinates are sent to our backend to compute nearby results. We do not track your location in the background or over time, and we do not share it with advertisers. You can deny or revoke location access in your device settings at any time — the app still works, centered on Grenada.</p>
+
+    <p>While the app is open, it may <strong>continuously read your location</strong> (not just once) so it can nudge you when you're near a spot worth trying. This still happens only while you're actively using the app — never in the background.</p>
+
+    <p><strong>Your anonymous ID.</strong> To let you save spots and itineraries across sessions without a signup wall, the app creates an <strong>anonymous account</strong> for you (via Supabase anonymous authentication). This is a random ID stored on your device; it is <strong>not</strong> linked to your name, email, or real-world identity.</p>
+
+    <p><strong>Content you create.</strong> When you use the app you may create:</p>
+    <ul>
+      <li><strong>Saved spots</strong> and <strong>saved itineraries</strong> (kept so they're there next time).</li>
+      <li><strong>Community submissions</strong> — if you suggest a spot ("my auntie's food"), we store what you enter: place name, why it's special, parish, and any optional photo link or location you add.</li>
+      <li><strong>Video suggestions</strong> — if you suggest a clip for a spot, we store the TikTok/Instagram/YouTube link you paste, for our team to review.</li>
+    </ul>
+    <p>This content is stored with our backend provider so the app can show it back to you (and, for submissions, so our team can review it).</p>
+
+    <p><strong>Technical basics.</strong> Like any connected app, standard connection data (such as your IP address) is processed by our hosting providers to deliver the service. We do <strong>not</strong> add third-party analytics or advertising SDKs.</p>
+
+    <h2>How your information is used</h2>
+    <ul>
+      <li>To show you nearby and relevant food spots.</li>
+      <li>To save your spots and itineraries so they persist.</li>
+      <li>To generate AI food itineraries when you ask (see below).</li>
+      <li>To review community-submitted spots and video suggestions before they appear.</li>
+    </ul>
+
+    <h2>Who we share it with</h2>
+    <p>We don't sell or rent your data. We use a small number of service providers to run the app:</p>
+    <ul>
+      <li><strong>Supabase</strong> — our backend and database host, which stores your anonymous ID, saves, itineraries, and submissions.</li>
+      <li><strong>Anthropic (Claude AI)</strong> — when you use "Plan my food trip," the preferences you choose and (if available) your approximate location are sent to our server and on to Anthropic to generate your itinerary. We don't send your identity. This is processed to return your plan.</li>
+      <li><strong>Embedded video platforms (TikTok, Instagram, YouTube)</strong> — a spot may display a clip embedded from one of these platforms. When a clip loads, that platform may set cookies or collect data under <em>its own</em> privacy policy. We only embed public links; we don't upload or host videos.</li>
+      <li><strong>Maps</strong> — tapping "Take me there" opens your device's maps app (e.g., Apple Maps or Google Maps), which is governed by that app's own privacy policy.</li>
+    </ul>
+
+    <h2>What we don't do</h2>
+    <ul>
+      <li>No advertising, and no selling or renting of your data.</li>
+      <li>No third-party ad or analytics trackers, and no tracking you across other apps or websites.</li>
+    </ul>
+
+    <h2>Keeping and deleting your data</h2>
+    <p>You can remove your saved spots and itineraries in the app. Because your account is anonymous, uninstalling the app removes the anonymous ID from your device. To request deletion of data associated with your anonymous ID, contact us (see below) and we'll help.</p>
+
+    <h2>Children</h2>
+    <p>Island Pot isn't directed at children under 13, and we don't knowingly collect their personal information.</p>
+
+    <h2>Changes to this policy</h2>
+    <p>We may update this policy as the app evolves. When we do, we'll change the "Last updated" date above.</p>
+
+    <h2>Contact</h2>
+    <p>Questions or requests about your privacy? Email us at <a href="mailto:ykm.png@gmail.com">ykm.png@gmail.com</a>.</p>
+
+    <hr />
+    <footer>Island Pot — Discover the real taste of Grenada.</footer>
+  </div>
+</body>
+</html>
